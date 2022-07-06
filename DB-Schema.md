@@ -1,2 +1,3 @@
-![InstaFlick](https://user-images.githubusercontent.com/99637335/177588337-3213925b-9f5f-4a32-b488-5bd39be09ac2.png)
+
+![instaflickUpdate](https://user-images.githubusercontent.com/99637335/177592198-10576a1d-cfd2-4710-b515-2c7fff9c36dd.png)
 
