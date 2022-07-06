@@ -17,3 +17,7 @@
 * Posts can have multiple comments 
 * Logged-in users can create comments on their own post or on someone else post
 * Comments can be deleted only by the creator of the comment.
+
+### Bonues
+#### Search Bar
+* Can list results of users with accounts on the website that match the search filter
