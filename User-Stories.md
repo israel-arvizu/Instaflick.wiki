@@ -1,5 +1,5 @@
 ## Posts
-### View
+#### View
 * As a user I want to be able to view my post from my profile page and view others people post from the homepage
 ### Creating
 * As a user I want to be able to create a new post
