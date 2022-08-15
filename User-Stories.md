@@ -18,19 +18,17 @@
 #### Delete
 * As a user I want to be able to delete any one of my comments
 
-## Followers
+## Search Bar
 #### View
-* As a user I want to be able to view my followers and other peoples followers
-#### Create
-* As a user I want to be able to follow someone 
-#### Update/Delete 
-* As a user I want to be able to unfollow someone
-
-## Bonus
-### Search Bar
 * As a user I want to be able to search for a user on the search bar
 * As a user I want to be able to view the results of the search bar
 * As a user I want to be able to click on the profile results from the search bar
+
+## Bonus
+### Followers
+* As a user I want to be able to view my followers and other peoples followers
+* As a user I want to be able to follow someone 
+* As a user I want to be able to unfollow someone
 ### Likes 
 * As a user I want to be able to view a posts likes 
 * As a user I want to be able to like mine or someone else's post
